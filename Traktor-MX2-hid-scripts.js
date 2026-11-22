@@ -1206,6 +1206,12 @@ class Deck {
                 return;
             }
 
+            if (this.keylockPressed) {
+                script.toggleControl(this.group, "pitch_adjust_set_default");
+                this.keylockIgnore = true;
+                return;
+            }
+
             if (this.isShiftPressed()) {
                 engine.setValue(this.group, "reloop_toggle", field.value);
                 return;
