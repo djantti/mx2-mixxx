@@ -324,6 +324,10 @@ const connectLed = (group, name, callback, trigger = true) => {
 const normalizeScalar = (value) => value / 4095;
 const dimColor = (color) => Math.max(LedOff, color - 2);
 
+const mapLedValue = (value, color) => {
+    return value ? color.full : color.dim;
+}
+
 // Control group name generators
 const qfxGroup = (channel) => {
     return `[QuickEffectRack1_[Channel${channel}]]`;
@@ -1323,12 +1327,12 @@ class Deck {
 
     previewButtonCallback(value, group, _key) {
         this.controller.setOutput(group, `!preview_${this.number}`,
-            this.mapLedValue(value, this.colorMap.previewColor), true);
+            mapLedValue(value, this.colorMap.previewColor), true);
     }
 
     viewButtonCallback(value, group, _key) {
         this.controller.setOutput(group, `!view_${this.number}`,
-            this.mapLedValue(value, this.colorMap.viewColor), true);
+            mapLedValue(value, this.colorMap.viewColor), true);
     }
 
     mstButtonCallback(value, _group, key) {
@@ -1353,7 +1357,7 @@ class Deck {
         }
 
         this.controller.setOutput(this.group, "sync_leader",
-            this.mapLedValue(value, outColor), true);
+            mapLedValue(value, outColor), true);
     }
 
     outputCallback(value, group, key) {
@@ -1375,7 +1379,7 @@ class Deck {
         if (color === undefined) {
             console.warn(`No output color found for '${key}'`);
         } else {
-            this.controller.setOutput(group, key, this.mapLedValue(value, color), true);
+            this.controller.setOutput(group, key, mapLedValue(value, color), true);
         }
     }
 
@@ -1450,10 +1454,6 @@ class Deck {
 
     activePadModifiers() {
         return Object.keys(this.padModifiers).filter((padNum) => this.padModifiers[padNum]);
-    }
-
-    mapLedValue(value, color) {
-        return value ? color.full : color.dim;
     }
 
     getPanelColor(value, key) {
@@ -1770,6 +1770,8 @@ class PadButton {
             script.toggleControl(stemGroup(this.deck.number, this.number), "mute");
         } else if (this.number >= 5) {
             // Lower four pads are used as stem control modifiers
+            this.controller.setOutput(this.deck.group, this.output,
+                mapLedValue(value, this.colorMap.unconnectedPadColor), true);
             this.deck.padModifiers[this.number - 1] = (value === 1);
         }
     }
@@ -1778,6 +1780,8 @@ class PadButton {
         const samplerPlaying = engine.getValue(this.samplerGroup, "play");
 
         if (this.number > Settings.samplersPerDeck) {
+            this.controller.setOutput(this.deck.group, this.output,
+                mapLedValue(value, this.colorMap.unconnectedPadColor), true);
             this.deck.padModifiers[this.number - 1] = (value === 1);
             return;
         }
