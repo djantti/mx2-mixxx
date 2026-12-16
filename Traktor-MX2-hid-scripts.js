@@ -79,7 +79,7 @@ const DefaultTheme = {
     inactivePadModeColor: LedColors.sky,
     activePadModeColor: LedColors.celeste,
 
-    // Inactive pad buttons
+    // Unconnected pad buttons
     unconnectedPadColor: LedColors.white,
 
     // Inactive pad buttons
@@ -90,6 +90,9 @@ const DefaultTheme = {
 
     // Alternate function pad buttons
     altPadColor: LedColors.orange,
+
+    // Modifier pad buttons
+    modifierPadColor: LedColors.white,
 
     // Sync buttons
     syncColor: LedColors.yellow,
@@ -130,6 +133,7 @@ const FrostbiteTheme = {
     inactivePadColor: LedColors.celeste,
     activePadColor: LedColors.sky,
     altPadColor: LedColors.purple,
+    modifierPadColor: LedColors.white,
     syncColor: LedColors.celeste,
     syncLeaderColor: LedColors.celeste,
     fxColor: LedColors.white,
@@ -160,6 +164,7 @@ const MojitoTheme = {
     inactivePadColor: LedColors.lime,
     activePadColor: LedColors.sky,
     altPadColor: LedColors.honey,
+    modifierPadColor: LedColors.white,
     syncColor: LedColors.green,
     syncLeaderColor: LedColors.green,
     fxColor: LedColors.white,
@@ -190,6 +195,7 @@ const SynthwaveTheme = {
     inactivePadColor: LedColors.sky,
     activePadColor: LedColors.orange,
     altPadColor: LedColors.magenta,
+    modifierPadColor: LedColors.white,
     syncColor: LedColors.sky,
     syncLeaderColor: LedColors.sky,
     fxColor: LedColors.white,
@@ -1771,7 +1777,7 @@ class PadButton {
         } else if (this.number >= 5) {
             // Lower four pads are used as stem control modifiers
             this.controller.setOutput(this.deck.group, this.output,
-                mapLedValue(value, this.colorMap.unconnectedPadColor), true);
+                mapLedValue(value, this.colorMap.modifierPadColor), true);
             this.deck.padModifiers[this.number - 1] = (value === 1);
         }
     }
@@ -1781,7 +1787,7 @@ class PadButton {
 
         if (this.number > Settings.samplersPerDeck) {
             this.controller.setOutput(this.deck.group, this.output,
-                mapLedValue(value, this.colorMap.unconnectedPadColor), true);
+                mapLedValue(value, this.colorMap.modifierPadColor), true);
             this.deck.padModifiers[this.number - 1] = (value === 1);
             return;
         }
@@ -1892,7 +1898,7 @@ class PadButton {
 
         // Set bottom row modifier pad colors
         this.controller.setOutput(this.deck.group, modifier,
-            this.colorMap.unconnectedPadColor.dim, false);
+            this.colorMap.modifierPadColor.dim, false);
 
         if (engine.getValue(stem, "mute") === 1) {
             if (Settings.matchPadColors) {
@@ -1917,7 +1923,7 @@ class PadButton {
         // Set bottom row modifier pad colors if enabled
         if (Settings.samplersPerDeck === 4) {
             this.controller.setOutput(this.deck.group, `!pad_button_${this.number + 4}`,
-                this.colorMap.unconnectedPadColor.dim, false);
+                this.colorMap.modifierPadColor.dim, false);
         }
 
         if (!engine.getValue(this.samplerGroup, "track_loaded")) {

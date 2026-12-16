@@ -111,6 +111,7 @@ Mapping options can be accessed from *Options -> Preferences -> Controllers -> T
 | Inactive pads | White | Color for connected, but currently inactive pads |
 | Active pads | Green | Color for currently active pads |
 | Alternate mode pads | Orange | Color for currently active pads in alternate mode. This includes looping samplers and pads activated while *holding* shift (**15**). |
+| Modifier pads | White | Color for modifier pads. Used **stems** mode and in **samples** mode with '4' samplers configured. |
 | Quick FX button | White | Color for Quick FX toggle button. Quick FX preset colors take preference over this setting. |
 | Headphone button | White | Color for headphone cue button |
 | Talkback button | White | Color for the talkback button |

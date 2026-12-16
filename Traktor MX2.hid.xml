@@ -631,6 +631,31 @@
             Color for currently active pads in alternate mode. This includes looping samplers and pads activated while holding 'Shift'.
           </description>
         </option>
+        <option
+          variable="modifierPadColor"
+          label="Modifier pads"
+          type="enum">
+            <value label="Red" color="#ff0000">red</value>
+            <value label="Carrot" color="#ff4000">carrot</value>
+            <value label="Orange" color="#ff8000">orange</value>
+            <value label="Honey" color="#ffbf00">honey</value>
+            <value label="Yellow" color="#ffff00">yellow</value>
+            <value label="Lime" color="#80ff00">lime</value>
+            <value label="Green" color="#00ff00">green</value>
+            <value label="Aqua" color="#00ff80">aqua</value>
+            <value label="Celeste" color="#00ffff">celeste</value>
+            <value label="Sky" color="#0080ff">sky</value>
+            <value label="Blue" color="#0000ff">blue</value>
+            <value label="Purple" color="#8000ff">purple</value>
+            <value label="Fuchsia" color="#bf00ff">fuchsia</value>
+            <value label="Magenta" color="#ff00ff">magenta</value>
+            <value label="Cerise" color="#ff0080">cerise</value>
+            <value label="Crimson" color="#ff0040">crimson</value>
+            <value label="White" color="#ffffff" default="true">white</value>
+          <description>
+            Color for modifier pads. Used stems mode and in samples mode with '4' samplers configured.
+          </description>
+        </option>
       </group>
       <group label="Mixer">
         <option
