@@ -20,7 +20,7 @@ Most knobs and buttons function as they are labeled and follow the manufacturer'
 | 4 | FX toggle button | <p>**Normal mode:** *Press* to toggle effect on / off or *hold* for momentary toggle</p><p>**Focus select mode:** Choose focused effect</p><p>**Focus mode:** *Press* to toggle focused effect parameter on / off or *hold* for momentary toggle</p> | Cycle through effects |
 | 5 | Favorites (FAV) button | Use next color for selected track | Use previous color for selected track |
 | 6 | Prepare (star symbol) button | Add track to Auto DJ queue (bottom) | Add track to Auto DJ queue (top) |
-| 7 | Browse encoder | <p>*Press* to load selected track</p><p>*Turn* to scroll through items in tracks listing</p> | <p>*Press* to enter the active sidebar item</p><p>*Turn* to scroll through items in library sidebar</p> |
+| 7 | Browse encoder | <p>*Press* to load selected track</p><p>*Turn* to scroll through items in tracks listing. When the preview deck is playing, turning the encoder seeks through the track instead.</p> | <p>*Press* to enter the active sidebar item</p><p>*Turn* to scroll through items in library sidebar</p> |
 | 8 | Preview (right triangle) button | Load and play / pause track in preview deck | Eject the currently loaded preview track |
 | 9 | View button | Toggle big library mode | Cycle bottom panel light effects for both decks |
 | 10 | Reverse play (REV) button | *Hold* to play track in reverse | *Hold* for reverse play with slip mode |

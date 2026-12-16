@@ -1076,6 +1076,12 @@ class Deck {
             return;
         }
 
+        if (engine.getValue("[PreviewDeck1]", "play")) {
+            const control = direction === 1 ? "playposition_up_small" : "playposition_down_small";
+            script.triggerControl("[PreviewDeck1]", control);
+            return;
+        }
+
         // Set focus only if search, tree view or tracks table is active
         if ([1, 2, 3].includes(focus)) {
             if (this.isShiftPressed()) {
