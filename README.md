@@ -18,7 +18,7 @@ Most knobs and buttons function as they are labeled and follow the manufacturer'
 | **4** | Effect toggle button | **Default**:<ul><li>Press to toggle effect on / off</li><li>Hold for momentary effect toggle</li></ul>**Focus select mode**:<ul><li>Choose focused effect</li></ul>**Focus mode**:<ul><li>Press to toggle focused effect parameter on / off</li></ul> ||
 | **5** | FAV button | Use next color for selected track | Use previous color for selected track |
 | **6** | ★ button | Add track to bottom of Auto DJ queue | Add track to top of Auto DJ queue |
-| **7** | Browse encoder | <ul><li>Press to load selected track</li><li>Turn to scroll through items in tracks listing</li><li>When the preview deck is playing, turning the encoder seeks through the track instead</li></ul><ul><li>Press to enter the active sidebar</li><li>Turn to scroll through items in library sidebar</li> |
+| **7** | Browse encoder | <ul><li>Press to load selected track</li><li>Turn to scroll through items in tracks listing or an open menu</li><li>When the preview deck is playing, turning the encoder seeks through the track instead</li></ul> | <ul><li>Press to enter the active sidebar item</li><li>Turn to scroll through items in library sidebar</li> |
 | **8** | ▶ button | <ul><li>Load and play selected track in preview deck</li><li>If a track is already playing, it will be paused instead</li></ul> | Eject the currently loaded preview deck track |
 | **9** | VIEW button | Toggle big library mode on / off | Cycle bottom panel light effects |
 | **10** | REV button | Hold to play track in reverse | Hold for reverse play with slip mode |
@@ -77,7 +77,7 @@ Mapping options can be edited in the preferences window, under *Options -> Prefe
 
 | Option | Default | Description |
 | --- | --- | --- |
-| Color theme | Default | <ul><li>Color theme used for button LEDs</li><li>Select **Custom** to use colors defined in the *Custom theme colors* section</li></ul> |
+| Color theme | Default | <ul><li>Color theme used for button LEDs</li><li>Select *Custom* to use colors defined in the *Custom theme colors* section</li></ul> |
 | Panel light effects | State triggers | Sets the active bottom panel light effect mode |
 | Sync panel light effects for both decks | On | <ul><li>Use the same panel light effect mode for both decks</li><li>If disabled, separate modes can be set for each deck</li></ul> |
 | Match pad colors to on-screen colors | On | <ul><li>Use on-screen colors for pad LEDs while in hotcues or stems mode</li><li>Selected theme colors will be used if this option is off</li></ul> |
@@ -89,20 +89,20 @@ Mapping options can be edited in the preferences window, under *Options -> Prefe
 | --- | --- | --- |
 | Effect focus button | White | Color for the effect focus button |
 | Effect toggle buttons | Orange | Color for effect on / off toggle buttons |
-| Effect assign buttons | Orange | Color for effect unit assign buttons |
-| Favorite button | White | Color for the ← and → buttons |
-| Prepare button | White | Color for the ★ button |
-| Preview button | White | Color for the ▶ button |
+| Effect assign buttons | Orange | Color for ← and → (effect assign) buttons |
+| Favorite button | White | Color for the FAV button |
+| Prepare button | White | Color for the ★ (prepare) button |
+| Preview button | White | Color for the ▶ (preview) button |
 | View button | White | Color for the VIEW button |
-| Turntable mode button | Blue | Color for the wheel TT mode button |
+| Turntable mode button | Blue | Color for the wheel TT (turntable) mode button |
 | Jog mode button | Blue | Color for the wheel JOG mode button |
-| Slip mode button | Red | Color for the FLX button |
-| Reverse play button | Red | Color for the REV button |
+| Slip mode button | Red | Color for the FLX (slip mode) button |
+| Reverse play button | Red | Color for the REV (reverse play) button |
 | Cue button | Blue | Color for the CUE button |
 | Play button | Green | Color for the PLAY button |
 | Keylock button | Magenta | Color for the keylock button |
-| Sync button | Yellow | Color for the SNC button |
-| Sync leader button | Yellow | Color for the MST button |
+| Sync button | Yellow | Color for the SNC (sync) button |
+| Sync leader button | Yellow | Color for the MST (sync leader) button |
 | Inactive mode buttons | Sky | Color for inactive pad mode buttons |
 | Active mode button | Celeste | Color for the active pad mode button |
 | Unconnected pads | White | <ul><li>Color for unconnected pads</li><li>Used for unset hotcues and unloaded samplers</li></ul> |
@@ -111,20 +111,20 @@ Mapping options can be edited in the preferences window, under *Options -> Prefe
 | Alternate mode pads | Orange | <ul><li>Color for currently active pads in alternate mode</li><li>This includes looping samplers and pads activated while holding SHIFT</li></ul> |
 | Modifier pads | White | <ul><li>Color for modifier pads</li><li>Used in stems mode and in samples mode with 4 samplers configured</li></ul> |
 | Quick Effect button | White | <ul><li>Color for Quick Effect toggle button</li><li>Quick Effect preset colors take preference over this setting</li></ul> |
-| Headphone button | White | Color for headphone cue button |
-| Talkback button | White | Color for the MIC button |
+| Headphone button | White | Color for the headphone cue button |
+| Talkover button | White | Color for the MIC (talkover) button |
 | Signal peak indicators | Red | Color for the main output and microphone input peak indicator LEDs |
-| Alternate mode indicators | Red | <ul><li>Color for buttons in alternate mode</li><li>Used by sync leader button when long range rate faders are active</li></ul> |
+| Alternate mode indicators | Red | <ul><li>Color for buttons in alternate mode</li><li>Used by MST (sync leader) button when long range rate faders are active</li></ul> |
 
 ### Panel effect colors
 
 | Option | Default | Description |
 | --- | --- | --- |
 | Use bright panel lights | On | <ul><li>Use full LED brightness for bottom panel lights</li><li>This also enables dim standby lights for *Beat indicators* and *State triggers* modes</li></ul> |
-| Left deck color | Red | Color for left deck bottom panel light effects |
-| Right deck color | Blue | Color for right deck bottom panel light effects |
+| Left deck color | Red | Color for deck A (left deck) bottom panel light effects |
+| Right deck color | Blue | Color for deck B (right deck) bottom panel light effects |
 
-### Panel light triggers
+### State trigger lights
 
 | Option | Default | Description |
 | --- | --- | --- |
@@ -139,16 +139,16 @@ Mapping options can be edited in the preferences window, under *Options -> Prefe
 
 | Option | Default | Description |
 | --- | --- | --- |
-| Button 1 preset | 1 | Quick Effect chain to load when preset button **1** is pressed |
-| Button 1 color | Red | Color for Quick Effect preset button **1** |
-| Button 2 preset | 2 | Quick Effect chain to load when preset button **2** is pressed |
-| Button 2 color | Green | Color for Quick Effect preset button **2** |
-| Button 3 preset | 3 | Quick Effect chain to load when preset button **3** is pressed |
-| Button 3 color | Blue | Color for Quick Effect preset button **3** |
-| Button 4 preset | 4 | Quick Effect chain to load when preset button **4** is pressed |
-| Button 4 color | Yellow | Color for Quick Effect preset button **4** |
-| Filter preset | 11 | Quick Effect chain to load when **FILTER** preset button is pressed |
-| Filter color | Orange | Color for **FILTER** Quick Effect preset button |
+| Button 1 preset | 1 | Quick Effect chain to load when preset button 1 is pressed |
+| Button 1 color | Red | Color for Quick Effect preset button 1 |
+| Button 2 preset | 2 | Quick Effect chain to load when preset button 2 is pressed |
+| Button 2 color | Green | Color for Quick Effect preset button 2 |
+| Button 3 preset | 3 | Quick Effect chain to load when preset button 3 is pressed |
+| Button 3 color | Blue | Color for Quick Effect preset button 3 |
+| Button 4 preset | 4 | Quick Effect chain to load when preset button 4 is pressed |
+| Button 4 color | Yellow | Color for Quick Effect preset button 4 |
+| Filter preset | 11 | Quick Effect chain to load when FILTER preset button is pressed |
+| Filter color | Orange | Color for FILTER Quick Effect preset button |
 
 ### Jog wheels
 
@@ -176,4 +176,4 @@ Mapping options can be edited in the preferences window, under *Options -> Prefe
 
 | Option | Default | Description |
 | --- | --- | --- |
-| Enable software output gain control | Off | <ul><li>Use Mixxx's Main knob to control the internal output gain</li><li>Enabling software output gain control is not recommended as it can lead to audio clipping issues</li></ul> |
+| Enable software output gain control | Off | <ul><li>Use MAIN knob to control Mixxx's internal output gain</li><li>Enabling software output gain control is not recommended as it can lead to audio clipping issues</li></ul> |

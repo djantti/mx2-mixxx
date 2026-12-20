@@ -101,7 +101,7 @@ const DefaultTheme = {
     // FX button color
     fxColor: LedColors.white,
 
-    // Headphone and talkback buttons
+    // Headphone and talkover buttons
     pflColor: LedColors.white,
     micColor: LedColors.white,
 

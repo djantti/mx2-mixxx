@@ -26,7 +26,7 @@ To use the MX2's audio outputs and inputs, select {guilabel}`Traktor MX2` as the
 :align: center
 :width: 100%
 
-<img src="native_instruments_traktor_mx2.png" alt="Native Instruments Traktor MX2 (schematic view)" class="pretty-figures" width="100%">
+<img src="../../_static/controllers/native_instruments_traktor_mx2.png" alt="Native Instruments Traktor MX2 (schematic view)" class="pretty-figures" width="100%">
 
 *Native Instruments Traktor MX2 (schematic view)*
 ```
@@ -150,9 +150,9 @@ Light effect modes can be switched by pressing {hwlabel}`SHIFT` + {hwlabel}`VIEW
 * - **7**
   - Browse encoder
   - - Press to load selected track
-    - Turn to scroll through items in tracks listing
+    - Turn to scroll through items in tracks listing or an open menu
     - When the preview deck is playing, turning the encoder seeks through the track instead
-  - - Press to enter the active sidebar
+  - - Press to enter the active sidebar item
     - Turn to scroll through items in library sidebar
 * - **8**
   - {hwlabel}`▶` button
@@ -408,7 +408,7 @@ Mapping options can be edited in the preferences window, under {guilabel}`Prefer
   - Default
   - - Color theme used for button LEDs
     - Select {guilabel}`Custom` to use colors defined in the {guilabel}`Custom theme colors` section
-* - Panel light effects
+* - State trigger lights
   - State triggers
   - Sets the active bottom panel light effect mode
 * - Sync panel light effects for both decks
@@ -441,31 +441,31 @@ Mapping options can be edited in the preferences window, under {guilabel}`Prefer
   - Color for effect on / off toggle buttons
 * - Effect assign buttons
   - Orange
-  - Color for effect unit assign buttons
+  - Color for {hwlabel}`←` and {hwlabel}`→` (effect assign) buttons
 * - Favorite button
   - White
-  - Color for the {hwlabel}`←` and {hwlabel}`→` buttons
+  - Color for the {hwlabel}`FAV` (favorite) button
 * - Prepare button
   - White
-  - Color for the {hwlabel}`★` button
+  - Color for the {hwlabel}`★` (prepare) button
 * - Preview button
   - White
-  - Color for the {hwlabel}`▶` button
+  - Color for the {hwlabel}`▶` (preview) button
 * - View button
   - White
   - Color for the {hwlabel}`VIEW` button
 * - Turntable mode button
   - Blue
-  - Color for the wheel {hwlabel}`TT` mode button
+  - Color for the wheel {hwlabel}`TT` (turntable) mode button
 * - Jog mode button
   - Blue
   - Color for the wheel {hwlabel}`JOG` mode button
 * - Slip mode button
   - Red
-  - Color for the {hwlabel}`FLX` button
+  - Color for the {hwlabel}`FLX` (slip mode) button
 * - Reverse play button
   - Red
-  - Color for the {hwlabel}`REV` button
+  - Color for the {hwlabel}`REV` (reverse play) button
 * - Cue button
   - Blue
   - Color for the {hwlabel}`CUE` button
@@ -477,10 +477,10 @@ Mapping options can be edited in the preferences window, under {guilabel}`Prefer
   - Color for the keylock button
 * - Sync button
   - Yellow
-  - Color for the {hwlabel}`SNC` button
+  - Color for the {hwlabel}`SNC` (sync) button
 * - Sync leader button
   - Yellow
-  - Color for the {hwlabel}`MST` button
+  - Color for the {hwlabel}`MST` (sync leader) button
 * - Inactive mode buttons
   - Sky
   - Color for inactive pad mode buttons
@@ -511,17 +511,17 @@ Mapping options can be edited in the preferences window, under {guilabel}`Prefer
     - Quick Effect preset colors take preference over this setting.
 * - Headphone button
   - White
-  - Color for headphone cue button
-* - Talkback button
+  - Color for the headphone cue button
+* - Talkover button
   - White
-  - Color for the {hwlabel}`MIC` button
+  - Color for the {hwlabel}`MIC` (talkback) button
 * - Signal peak indicators
   - Red
   - Color for the main output and microphone input peak indicator LEDs
 * - Alternate mode indicators
   - Red
   - - Color for buttons in alternate mode
-    - Used by sync leader button when long range rate faders are active
+    - Used by {hwlabel}`MST` (sync leader) button when long range rate faders are active
 ```
 
 ### Panel effect colors
@@ -538,10 +538,10 @@ Mapping options can be edited in the preferences window, under {guilabel}`Prefer
     - This also enables dim standby lights for {guilabel}`Beat indicators` and {guilabel}`State triggers` modes
 * - Left deck color
   - Red
-  - Color for left deck bottom panel light effects
+  - Color for deck {hwlabel}`A` (left deck) bottom panel light effects
 * - Right deck color
   - Blue
-  - Color for right deck bottom panel light effects
+  - Color for deck {hwlabel}`B` (right deck) bottom panel light effects
 ```
 
    :::{note}
@@ -688,7 +688,7 @@ Mapping options can be edited in the preferences window, under {guilabel}`Prefer
   - **Description**
 * - Enable software output gain control
   - Off
-  - Use Mixxx's {guilabel}`Main` knob to control the internal output gain
+  - Use {hwlabel}`MAIN` knob to control Mixxx's internal output gain
 ```
 
    :::{note}

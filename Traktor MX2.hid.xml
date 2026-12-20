@@ -27,7 +27,7 @@
         <value label="Mojito">Mojito</value>
         <value label="Synthwave">Synthwave</value>
         <description>
-          Sets the color theme for button LEDs. Select 'Custom' to use colors defined in the 'Custom color theme' section.
+          Color theme for button LEDs. Select 'Custom' to use colors defined in the 'Custom color theme' section.
         </description>
       </option>
       <option
@@ -58,7 +58,7 @@
         type="boolean"
         default="true">
         <description>
-          Use on-screen colors for pad LEDs while in hotcues or stems mode. Theme colors will be used if this option is off.
+          Use on-screen colors for pad LEDs while in hotcues or stems mode. Selected theme colors will be used if this option is off.
         </description>
       </option>
       <option
@@ -75,7 +75,7 @@
       <group label="Effect units">
         <option
           variable="focusColor"
-          label="FX focus button"
+          label="Effect focus button"
           type="enum">
             <value label="Red" color="#ff0000">red</value>
             <value label="Carrot" color="#ff4000">carrot</value>
@@ -100,7 +100,7 @@
         </option>
         <option
           variable="effectColor"
-          label="FX toggle buttons"
+          label="Effect toggle buttons"
           type="enum">
             <value label="Red" color="#ff0000">red</value>
             <value label="Carrot" color="#ff4000">carrot</value>
@@ -125,7 +125,7 @@
         </option>
         <option
           variable="assignColor"
-          label="FX assign buttons"
+          label="Effect assign buttons"
           type="enum">
             <value label="Red" color="#ff0000">red</value>
             <value label="Carrot" color="#ff4000">carrot</value>
@@ -145,7 +145,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for effect unit assign buttons.
+            Color for ← and → (effect assign) buttons.
           </description>
         </option>
       </group>
@@ -172,7 +172,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for the favorite (FAV) button.
+            Color for the FAV button.
           </description>
         </option>
         <option
@@ -197,7 +197,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for the prepare (star symbol) button.
+            Color for the ★ (prepare) button.
           </description>
         </option>
         <option
@@ -222,7 +222,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for the preview (right triangle) button.
+            Color for the ▶ (preview) button.
           </description>
         </option>
         <option
@@ -247,7 +247,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for the view button.
+            Color for the VIEW button.
           </description>
         </option>
       </group>
@@ -274,7 +274,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the wheel turntable mode (TT) button.
+            Color for the wheel TT (turntable) mode button.
           </description>
         </option>
         <option
@@ -299,7 +299,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the wheel jog mode button.
+            Color for the wheel JOG mode button.
           </description>
         </option>
         <option
@@ -324,7 +324,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the slip mode (FLX) button.
+            Color for the FLX (slip mode) button.
           </description>
         </option>
         <option
@@ -349,7 +349,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the reverse play (REV) button.
+            Color for the REV (reverse play) button.
           </description>
         </option>
         <option
@@ -374,7 +374,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the cue button.
+            Color for the CUE button.
           </description>
         </option>
         <option
@@ -399,7 +399,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the play button.
+            Color for the PLAY button.
           </description>
         </option>
         <option
@@ -449,7 +449,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the sync (SNC) button.
+            Color for the SNC (sync) button.
           </description>
         </option>
         <option
@@ -474,7 +474,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for the sync leader (MST) button.
+            Color for the MST (sync leader) button.
           </description>
         </option>
       </group>
@@ -553,7 +553,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for unconnected pads. Used for unset hotcues, unloaded samplers and modifier pads.
+            Color for unconnected pads. Used for unset hotcues and unloaded samplers.
           </description>
         </option>
         <option
@@ -628,7 +628,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for currently active pads in alternate mode. This includes looping samplers and pads activated while holding 'Shift'.
+            Color for currently active pads in alternate mode. This includes looping samplers and pads activated while holding 'SHIFT'.
           </description>
         </option>
         <option
@@ -660,7 +660,7 @@
       <group label="Mixer">
         <option
           variable="fxColor"
-          label="Quick FX button"
+          label="Quick Effect button"
           type="enum">
             <value label="Red" color="#ff0000">red</value>
             <value label="Carrot" color="#ff4000">carrot</value>
@@ -680,7 +680,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for Quick FX toggle button. Quick FX preset colors take preference over this setting.
+            Color for Quick Effect toggle button. Quick Effect preset colors take preference over this setting.
           </description>
         </option>
         <option
@@ -705,7 +705,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for headphone cue button.
+            Color for the headphone cue button.
           </description>
         </option>
         <option
@@ -730,7 +730,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff" default="true">white</value>
           <description>
-            Color for the talkover button.
+            Color for the MIC (talkover) button.
           </description>
         </option>
       </group>
@@ -782,7 +782,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for buttons in alternate mode. Used by sync leader (MST) button when long range rate faders are active.
+            Color for buttons in alternate mode. Used by MST (sync leader) button when long range rate faders are active.
           </description>
         </option>
       </group>
@@ -795,7 +795,7 @@
           type="boolean"
           default="true">
           <description>
-            Use full LED brightness for bottom panel lights. This also enables dim standby lights for beat indicators and state triggers.
+            Use full LED brightness for bottom panel lights. This also enables dim standby lights for 'Beat indicators' and 'State triggers' modes.
           </description>
         </option>
         <option
@@ -820,7 +820,7 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for left deck (A) bottom panel light effects.
+            Color for deck A (left deck) bottom panel light effects.
           </description>
         </option>
         <option
@@ -845,12 +845,12 @@
             <value label="Crimson" color="#ff0040">crimson</value>
             <value label="White" color="#ffffff">white</value>
           <description>
-            Color for right deck (B) bottom panel light effects.
+            Color for deck B (right deck) bottom panel light effects.
           </description>
         </option>
       </row>
     </group>
-    <group label="Panel light triggers">
+    <group label="State trigger lights">
       <row>
         <row orientation="vertical">
           <group label="Track playing">
@@ -968,7 +968,7 @@
         </row>
       </row>
     </group>
-    <group label="Quick FX buttons">
+    <group label="Quick Effect buttons">
       <row>
         <row orientation="vertical">
           <group label="Button 1">
@@ -981,7 +981,7 @@
               step="1"
               default="1">
               <description>
-                Quick FX chain to load when preset button '1' is pressed.
+                Quick Effect chain to load when preset button '1' is pressed.
               </description>
             </option>
             <option
@@ -1006,7 +1006,7 @@
                 <value label="Crimson" color="#ff0040">crimson</value>
                 <value label="White" color="#ffffff">white</value>
               <description>
-                Color for Quick FX preset button '1'.
+                Color for Quick Effect preset button '1'.
               </description>
             </option>
           </group>
@@ -1022,7 +1022,7 @@
               step="1"
               default="2">
               <description>
-                Quick FX chain to load when preset button '2' is pressed.
+                Quick Effect chain to load when preset button '2' is pressed.
               </description>
             </option>
             <option
@@ -1047,7 +1047,7 @@
                 <value label="Crimson" color="#ff0040">crimson</value>
                 <value label="White" color="#ffffff">white</value>
               <description>
-                Color for Quick FX preset button '2'.
+                Color for Quick Effect preset button '2'.
               </description>
             </option>
           </group>
@@ -1063,7 +1063,7 @@
               step="1"
               default="3">
               <description>
-                Quick FX chain to load when preset button '3' is pressed.
+                Quick Effect chain to load when preset button '3' is pressed.
               </description>
             </option>
             <option
@@ -1088,7 +1088,7 @@
                 <value label="Crimson" color="#ff0040">crimson</value>
                 <value label="White" color="#ffffff">white</value>
               <description>
-                Color for Quick FX preset button '3'.
+                Color for Quick Effect preset button '3'.
               </description>
             </option>
           </group>
@@ -1104,7 +1104,7 @@
               step="1"
               default="4">
               <description>
-                Quick FX chain to load when preset button '4' is pressed.
+                Quick Effect chain to load when preset button '4' is pressed.
               </description>
             </option>
             <option
@@ -1129,7 +1129,7 @@
                 <value label="Crimson" color="#ff0040">crimson</value>
                 <value label="White" color="#ffffff">white</value>
               <description>
-                Color for Quick FX preset button '4'.
+                Color for Quick Effect preset button '4'.
               </description>
             </option>
           </group>
@@ -1145,7 +1145,7 @@
               step="1"
               default="11">
               <description>
-                Quick FX chain to load when 'Filter' preset button is pressed.
+                Quick Effect chain to load when 'FILTER' preset button is pressed.
               </description>
             </option>
             <option
@@ -1170,7 +1170,7 @@
                 <value label="Crimson" color="#ff0040">crimson</value>
                 <value label="White" color="#ffffff">white</value>
               <description>
-                Color for 'Filter' Quick FX preset button.
+                Color for 'FILTER' Quick Effect preset button.
               </description>
             </option>
           </group>
@@ -1223,7 +1223,7 @@
         <value label="50%" default="true">0.5</value>
         <value label="75%">0.75</value>
         <description>
-          Controls the scratching speed when 'Shift' button is held.
+          Controls the scratching speed when 'SHIFT' button is held.
         </description>
       </option>
       <option
@@ -1234,7 +1234,7 @@
         <value label="200%" default="true">2</value>
         <value label="300%">3</value>
         <description>
-          Controls the jog wheel's quick seek speed when 'Shift' button is held.
+          Controls the jog wheel's quick seek speed when 'SHIFT' button is held.
         </description>
       </option>
       <option
@@ -1287,7 +1287,7 @@
         type="boolean"
         default="false">
         <description>
-          Use either 'Shift' button to control shifted functions on both decks.
+          Use either 'SHIFT' button to control shifted functions on both decks.
         </description>
       </option>
       <option
@@ -1305,7 +1305,7 @@
         type="boolean"
         default="true">
         <description>
-          Use rolling loops as the default loop pad mode. Regular loops can be activated by holding the 'Shift' button.
+          Use rolling loops as the default loop pad mode. Regular loops can be activated by holding the 'SHIFT' button.
         </description>
       </option>
     </group>
@@ -1316,7 +1316,7 @@
         type="boolean"
         default="false">
         <description>
-          Use the 'Main' knob to control Mixxx's internal output gain. Enabling this is not recommended as it can lead to audio clipping issues.
+          Use the 'MAIN' knob to control Mixxx's internal output gain. Enabling this is not recommended as it can lead to audio clipping issues.
         </description>
       </option>
     </group>
