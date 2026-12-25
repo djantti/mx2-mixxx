@@ -223,7 +223,7 @@ Light effect modes can be switched by pressing {hwlabel}`SHIFT` + {hwlabel}`VIEW
   - - **Default**:
       - Press to set and enable a loop of the defined number of beats
       - Turn to halve or double loop size
-      - Turn while holding keylock button (**19**) to adjust track pitch or press for to reset pitch
+      - Turn while holding keylock button (**19**) to adjust track pitch or press to reset pitch
     - **Stems mode**:
       - Turn while holding modifier pads (**26**) to adjust stem track effect super parameter
       - Press while *holding modifier pads (**26**) to toggle stem Quick Effect on / off or hold for momentary toggle
